@@ -85,7 +85,7 @@ Welcome to the registration_api wiki!
      
         ```json
         {
-        "id": <user_id>(provided by edX),
+        "id": <user_id> (provided by edX),
         "username": "<username>",
         "email": "email id"
         }
